@@ -44,6 +44,7 @@ export const Products: React.FC<ProductsProps> = ({ content, products }) => {
                 aspectRatio="4/3"
                 rounded="0"
                 priority={i === 0}
+                imageClassName={p.name === 'QuanHub' ? 'scale-[0.7]' : undefined}
                 className="transition-transform duration-500 group-hover:scale-[1.03]"
               />
             </a>

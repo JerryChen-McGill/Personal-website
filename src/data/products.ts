@@ -2,6 +2,25 @@ import { Product, Interest } from '../types';
 
 export const products: Product[] = [
   {
+    name: "MomentNote iOS App",
+    desc: "A minimalist daily journal for capturing thoughts, moods, and everyday moments, with customizable entries, on-device storage, iCloud sync, and image export.",
+    link: "https://apps.apple.com/ca/app/momentnote-daily-journal/id6756984234",
+    image: "https://image.thum.io/get/width/1200/crop/800/noanimate/https://apps.apple.com/ca/app/momentnote-daily-journal/id6756984234"
+  },
+  {
+    name: "KitchenMaster",
+    desc: "An AI-powered cooking assistant that helps users discover recipes, plan meals, and master culinary techniques. Leveraging Gemini API to provide intelligent cooking guidance and personalized recommendations.",
+    link: "https://jerrychen-mcgill.github.io/KitchenMaster/",
+    repoLink: "https://github.com/JerryChen-McGill/kitchenMaster",
+    image: "/Personal-website/img/GitHub Projects.JPG"
+  },
+  {
+    name: "MathNexus",
+    desc: "An interactive math learning platform featuring classic puzzles like Sudoku, Tower of Hanoi, Tangram, and Gomoku. Built with React and designed to make mathematics engaging and fun for learners of all ages.",
+    link: "https://github.com/JerryChen-McGill/MathNexus",
+    image: "/Personal-website/img/mathnexus.jpg"
+  },
+  {
     name: "QuanHub",
     desc: "An interactive decision tree that recommends suitable statistical methods based on your data type and research objectives.",
     link: "https://jerrychen-mcgill.github.io/Quantitative-Method-Recommender/",
@@ -26,12 +45,6 @@ export const products: Product[] = [
     link: "https://jerrychen-mcgill.github.io/images/color-paper-qr.jpg",
     image: "/Personal-website/img/products/color-paper.jpg",
     isMiniProgram: true
-  },
-  {
-    name: "MomentNote iOS App",
-    desc: "A minimalist daily journal for capturing thoughts, moods, and everyday moments, with customizable entries, on-device storage, iCloud sync, and image export.",
-    link: "https://apps.apple.com/ca/app/momentnote-daily-journal/id6756984234",
-    image: "https://image.thum.io/get/width/1200/crop/800/noanimate/https://apps.apple.com/ca/app/momentnote-daily-journal/id6756984234"
   },
   {
     name: "Startup Board Game",
@@ -59,19 +72,6 @@ export const products: Product[] = [
     link: "https://jerrychen-mcgill.github.io",
     repoLink: "https://github.com/JerryChen-McGill/Personal-website",
     image: "/Personal-website/img/portfolio.jpg"
-  },
-  {
-    name: "MathNexus",
-    desc: "An interactive math learning platform featuring classic puzzles like Sudoku, Tower of Hanoi, Tangram, and Gomoku. Built with React and designed to make mathematics engaging and fun for learners of all ages.",
-    link: "https://github.com/JerryChen-McGill/MathNexus",
-    image: "/Personal-website/img/mathnexus.jpg"
-  },
-  {
-    name: "KitchenMaster",
-    desc: "An AI-powered cooking assistant that helps users discover recipes, plan meals, and master culinary techniques. Leveraging Gemini API to provide intelligent cooking guidance and personalized recommendations.",
-    link: "https://jerrychen-mcgill.github.io/KitchenMaster/",
-    repoLink: "https://github.com/JerryChen-McGill/kitchenMaster",
-    image: "/Personal-website/img/GitHub Projects.JPG"
   },
 ];
 
