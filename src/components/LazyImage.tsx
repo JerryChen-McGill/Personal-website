@@ -5,6 +5,7 @@ interface LazyImageProps {
   alt: string;
   className?: string;
   imageClassName?: string;
+  objectFit?: React.CSSProperties['objectFit'];
   aspectRatio?: string;
   rounded?: string;
   onClick?: () => void;
@@ -16,6 +17,7 @@ export const LazyImage: React.FC<LazyImageProps> = ({
   alt,
   className = '',
   imageClassName = '',
+  objectFit = 'cover',
   aspectRatio,
   rounded,
   onClick,
@@ -108,6 +110,7 @@ export const LazyImage: React.FC<LazyImageProps> = ({
           onLoad={() => setIsLoaded(true)}
           onError={() => setError(true)}
           className={`w-full h-full object-cover transition-opacity duration-500 ${isLoaded ? 'opacity-100' : 'opacity-0'} ${imageClassName}`}
+          style={{ objectFit }}
           referrerPolicy="no-referrer"
         />
       )}

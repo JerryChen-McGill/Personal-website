@@ -37,14 +37,14 @@ export const Products: React.FC<ProductsProps> = ({ content, products }) => {
       <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-3">
         {products.map((p, i) => (
           <article key={p.name} className="group flex h-full flex-col overflow-hidden rounded-[1.5rem] border border-black/10 bg-white transition-all duration-300 hover:-translate-y-1 hover:border-black/20 hover:shadow-xl hover:shadow-black/5">
-            <a href={p.link} target="_blank" rel="noreferrer" aria-label={`${p.isMiniProgram ? content.scanInWechat : content.visitProject}: ${p.name}`} className="block overflow-hidden bg-[#F1EFEC]">
+            <a href={p.link} target="_blank" rel="noreferrer" aria-label={`${p.isMiniProgram ? content.scanInWechat : content.visitProject}: ${p.name}`} className={`block overflow-hidden ${p.name === 'QuanHub' ? 'bg-white' : 'bg-[#F1EFEC]'}`}>
               <LazyImage
                 src={p.image}
                 alt={p.name}
                 aspectRatio="4/3"
                 rounded="0"
                 priority={i === 0}
-                imageClassName={p.name === 'QuanHub' ? 'scale-[0.7]' : undefined}
+                objectFit={p.name === 'QuanHub' ? 'contain' : 'cover'}
                 className="transition-transform duration-500 group-hover:scale-[1.03]"
               />
             </a>
