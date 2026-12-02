@@ -17,7 +17,8 @@ export const products: Product[] = [
   {
     name: "MathNexus",
     desc: "An interactive math learning platform featuring classic puzzles like Sudoku, Tower of Hanoi, Tangram, and Gomoku. Built with React and designed to make mathematics engaging and fun for learners of all ages.",
-    link: "https://github.com/JerryChen-McGill/MathNexus",
+    link: "https://jerrychen-mcgill.github.io/MathNexus",
+    repoLink: "https://github.com/JerryChen-McGill/MathNexus",
     image: "/Personal-website/img/mathnexus.jpg"
   },
   {
